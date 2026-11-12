@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="Author" content="VARNAS Romain">
+<meta name="Description" content="formulaire">
+<title>Premier formulaire</title>
+
+</head>
+
+<body>
+
+<form action="" method="get">
+    <h1>Premier formulaire</h1>
+<fieldset>
+    <legend>Remplir le formulaire</legend>
+
+
+<label for="login">Votre login</label>
+<input id="login" type="text" name="login" required minlength="8" maxlength="16" size="30" placeholder="Saisissez votre valeur">
+<input type="submit" name="envoi">
+<br>
+<label for="login">Votre mot de passe</label>
+<input id="mdp" type="password" name="pass" required minlength="8" maxlength="32" size="30" placeholder="Saisissez votre password">
+<input type="submit" name="Valider">
+<br>
+<label for="color">Votre couleur de fond </label>
+<input id="color" type="color">
+<br>
+<label for="size">Taille de la police</label>
+<input id="size" type="range">
+<button type="button">Valider</button>
+</fieldset>
+<fieldset>
+    <legend>identité</legend>
+    <label for="nom">Votre nom</label>
+    <input id="nom" type="text" name="name" placeholder="Saisissez votre nom">
+    <br>
+    <label for="prenom">Votre prénom</label>
+    <input type="text" name="prenom" placeholder="Saisissez votre prénom">
+    <br>
+    <label for="nais">Date de naissance</label>
+    <input type="date" name="naissance" placeholder="Saisisez votre date de naissance">
+</fieldset>
+<fieldset>
+<legend>Coordonnées</legend>
+<label for="num">Numéro</label>
+<input type="tel" id="num" name="num" placeholder="ex :21">
+<label for="type">Type de voie</label>
+<input type="tel" id="text" name="num" placeholder="Rue">
+<label for="nom">Nom de voie</label>
+<input type="tel" id="text" name="num" placeholder="ex :du labrador">
+<br>
+<label for="postal">Code postal</label>
+<input type="number" id="num" name="numero" placeholder="ex :99999">
+<br>
+<label for="city">Ville</label>
+<input type="texte" id="city" name="ville" placeholder="ex : clf">
+<br>
+<label for="tel">Tel mobile</label>
+<input type="tel" id="tel" name="tel" placeholder="ex : 0728459875">
+
+</fieldset>
+<fieldset>
+    <legend>Contact</legend>
+    <label for="couriel">Courriel :</label>
+    <input type="email" id="mail" name="mail" placeholder="ex : balisepascal@gmail.com">
+    <br>
+    <label for="url">URL :</label>
+    <input type="url" id="url" name="url" placeholder="ex : http://balisepascal.com">
+</fieldset>
+<fieldset>
+    <legend>Message</legend>
+    <label for="texte">Saisisez votre texte : </label>
+    <textarea id="texte" rows="50" cols="50">Message important</textarea>
+</fieldset>
+</form>
+
+
+
+
+    <footer>
+
+
+
+    </footer>
+</body>
+
+</html>
