@@ -17,7 +17,7 @@
 
 
 <label for="login">Votre login</label>
-<input id="login" type="text" name="login" required minlength="8" maxlength="16" size="30" placeholder="Saisissez votre valeur">
+<input id="login" type="text" name="login" required minlength="8" maxlength="16" size="30" placeholder="Saisissez votre valeur" required : autofocus>
 <input type="submit" name="envoi">
 <br>
 <label for="login">Votre mot de passe</label>
@@ -41,13 +41,29 @@
     <br>
     <label for="nais">Date de naissance</label>
     <input type="date" name="naissance" placeholder="Saisisez votre date de naissance">
+    <br>
+    <label for="sex">Votre sexe : </label>
+    <input type="radio" id="homme" name="sex" value="Masculin">
+    <label for="homme">Masculin</label>
+    <input type="radio" id="femme" name="sex" value="Féminin">
+    <label for="femme">Feminin </label>
+    <input type="radio" id="other" name="sex">
+    <label for="othier">Autre</label>
 </fieldset>
 <fieldset>
 <legend>Coordonnées</legend>
 <label for="num">Numéro</label>
 <input type="tel" id="num" name="num" placeholder="ex :21">
+
 <label for="type">Type de voie</label>
-<input type="tel" id="text" name="num" placeholder="Rue">
+<select>
+    <option>Rue</option>
+    <option>Allée</option>
+    <option>Avenue</option>
+    <option>Boulevard</option>
+    <option>chemin</option>
+</select>
+
 <label for="nom">Nom de voie</label>
 <input type="tel" id="text" name="num" placeholder="ex :du labrador">
 <br>
@@ -73,6 +89,35 @@
     <legend>Message</legend>
     <label for="texte">Saisisez votre texte : </label>
     <textarea id="texte" rows="50" cols="50">Message important</textarea>
+</fieldset>
+<fieldset>
+    <legend>Loisirs</legend>
+    <label for="sport">Sport</label>
+    <input type="checkbox" id="sport" name="sport">
+
+    <label for="lecture">lecture</label>
+    <input type="checkbox" id="lecture" name="lecture">
+
+    <label for="MusiqueMusique">Musique</label>
+    <input type="checkbox" id="Musique" name="Musique">
+
+    <label for="photo">Photo</label>
+    <input type="checkbox" id="photo" name="photo">
+
+    <label for="pays">Dernier pays visité</label>
+    <select>
+        <optgroup label="Europe">Europe</optgroup>
+        <option>France</option>
+        <option>Espagne</option>
+        <option>Royaume Unis</option>
+        <optgroup label="amerique">Amérique</optgroup>
+        <option>Canada</option>
+        <option>USA</option>
+        <optgroup label="Asie">Aise</optgroup>
+        <option>Chine</option>
+        <option>Japon</option>
+    </select>
+
 </fieldset>
 </form>
 
