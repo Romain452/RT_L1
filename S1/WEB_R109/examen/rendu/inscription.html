@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Inscription</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <nav> 
+        <a href="./index.html">Acceuil</a>
+        <a href="./ateliers.html">Ateliers</a>
+    </nav>
+    <body>
+        <from action="./reservations" method="post" enctype="multipart/from-data">
+        <div>
+        <br></br>
+        <label for="nom"> Nom :</label>
+        <input type="text" name="nom" id="nom" placeholder="Saisissez votre nom" required>
+         <br></br>
+        <label for="nom"> Prénom :</label>
+        <input type="text" name="prenom" id="prenom" placeholder="Saisissez votre prénom" required>
+         <br></br>
+        <label for="nom"> Adresse électronique </label>
+        <input type="email" name="email" id="email" placeholder="Saisissez votre adresse électronique" size="28px" required>
+         <br></br>
+        </div>
+
+        <div>
+         <label for="atelier"> Choisissez votre atelier : </label>
+        <select name="atelier"><option value="robotique">Robotique</option>  <option value ="Création Web"> Création Web</option> </select>
+        <br></br>
+        <label for="creneau"> Choisissez votre créneau </label>
+        <input type ="radio" name="creneau" id="creneau" placeholder="Choisissez votre créneau">
+        <label for="10h">10h</label>
+        <input type ="radio" name="creneau" id="creneau" placeholder="Choisissez votre créneau">
+        <label for="14h">14h</label>
+        <br></br>
+        
+        </div>
+          
+        <label for="besoin">Besoins particuliers (falcultatif) </label>
+        <input type="text" name="besoin" id="besoin" placeholder="" >
+
+
+          <br></br>
+
+         
+        <input type="submit" name="envoie" value="Valider">
+        </from>
+        
+        
+        </body>
+</html>

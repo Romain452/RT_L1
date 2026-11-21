@@ -1,0 +1,46 @@
+body {
+  text-align: center;
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 30px;
+  margin: 0;
+}
+
+header{
+    font-size: 30px;
+    background-color: darkgrey;
+    margin: 0;
+    height: 20vh;
+}
+
+main{
+    font-size: 30px;
+    background-color: peachpuff;
+    margin: 0;
+    height: 60vh;
+}
+
+footer{
+    font-size: 30px;
+    background-color: darkgrey;
+    margin: 0;
+    height: 20vh;
+}
+@media (max-width: 600px), (min-height: 1200px) {
+main{
+    color: red;
+}
+}
+
+@media (min-width: 601px) and (max-width: 1199px){
+main{
+    color: green;
+    
+}
+}
+
+@media (max-height: 300px),  (min-height:600px){
+    header, footer{
+        color: red;
+    }
+}

@@ -10,6 +10,16 @@
 
 <body>
 
+<input type="button" 
+       onclick="    /* Cet attribut indique ce qui se passe lors d'un clic */
+              listeFieldsets = document.getElementsByTagName('fieldset'); 
+                    /* on sélectionne tous les fieldsets */
+              for (x in listeFieldsets) { /* pour chaque fieldset */
+                     listeFieldsets[x].disabled = ! listeFieldsets[x].disabled;
+                     /* On ôte l'attribut */
+              } "
+       value="Activer/Désactiver"/>
+
 <form action="" method="get">
     <h1>Premier formulaire</h1>
 <fieldset>
@@ -68,7 +78,7 @@
 <input type="tel" id="text" name="num" placeholder="ex :du labrador">
 <br>
 <label for="postal">Code postal</label>
-<input type="number" id="num" name="numero" placeholder="ex :99999">
+<input type="text" id="num" name="numero" placeholder="ex :99999" pattern="[0-9]{5}" required>
 <br>
 <label for="city">Ville</label>
 <input type="texte" id="city" name="ville" placeholder="ex : clf">
@@ -119,6 +129,9 @@
     </select>
 
 </fieldset>
+
+<label for="fichiers">Joindre des fichiers :</label>
+<input type="file" id="fichiers" name="fichiers[]" multiple>
 </form>
 
 
