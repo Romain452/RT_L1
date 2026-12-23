@@ -1,0 +1,8 @@
+Dossier média du portfolio
+
+Déposez votre Curriculum Vitae exporté au format PDF dans ce dossier sous le nom exact :
+    cv.pdf
+
+La page cv.html activera automatiquement :
+- le bouton de téléchargement PDF (media/cv.pdf) ;
+- l'aperçu intégré du document via la balise HTML5 <object>.
